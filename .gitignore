@@ -1,0 +1,91 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# 🔐 Environment variables
+.env
+.env.*
+*.env
+
+# 🐍 Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# 📦 Virtual environment
+venv/
+env/
+ENV/
+.venv/
+
+# 📄 Logs
+*.log
+
+# 🧪 Testing / coverage
+.coverage
+.coverage.*
+htmlcov/
+.pytest_cache/
+
+# 📦 Build / distribution
+build/
+dist/
+*.egg-info/
+
+# 📂 IDE / Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 🖥️ OS files
+.DS_Store
+Thumbs.db
+
+# 🔑 Secrets / credentials
+*.json
+!package.json
+!tsconfig.json
+
+# 🚫 SQLite / local DB
+*.db
+*.sqlite3
+
+# 📁 Temporary files
+*.tmp
+*.bak
+
+# 🧾 Jupyter notebooks checkpoints
+.ipynb_checkpoints/
+
+# 🔒 Google credentials (IMPORTANT)
+creds.json
+service_account.json
+
+# 🔥 FastAPI specific (optional)
+*.pid
+
+# 🧹 Misc
+*.out
+*.err
